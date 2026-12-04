@@ -1,0 +1,8 @@
+kind: Pod
+apiVersion: v1
+metadata: 
+  name: debug-pod
+spec:
+  containers:
+  - name: debug
+    image: niranjan2505/debug:1.0.0
