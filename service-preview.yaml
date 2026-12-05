@@ -7,7 +7,7 @@ spec:
     app: backend
     tier: expense
     purpose: deployment
-    version: blue
+    version: green
   ports:
   - protocol: TCP
     port: 8080
