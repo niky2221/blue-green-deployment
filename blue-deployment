@@ -29,7 +29,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: niranjan2505/backend5.0.0
+        image: niranjan2505/backend:5.0.0
         envFrom:
         - configMapRef:
             name: backend-blue
