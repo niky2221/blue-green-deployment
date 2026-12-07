@@ -71,7 +71,7 @@ metadata:
     alb.ingress.kubernetes.io/scheme: internet-facing
     alb.ingress.kubernetes.io/target-type: ip
     alb.ingress.kubernetes.io/listen-ports: '[{"HTTPS": 443}]'
-    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:306625066523:certificate/c26e5df0-ee9c-4a93-8101-1a84fdb6987e
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:306625066523:certificate/2642e000-2156-452f-8349-85b6703cb31e
     alb.ingress.kubernetes.io/group.name: kubernetes-ingress
 spec:
   ingressClassName: alb
