@@ -33,5 +33,4 @@ spec:
         envFrom:
         - configMapRef:
             name: backend-blue
----
 
